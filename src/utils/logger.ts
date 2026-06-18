@@ -4,7 +4,7 @@ interface LogPayload {
   message: string;
   level: LogLevel;
   context?: string;
-  data?: any;
+  data?: unknown;
   timestamp: string;
 }
 
@@ -43,19 +43,19 @@ class Logger {
     }
   }
 
-  public info(message: string, context?: string, data?: any) {
+  public info(message: string, context?: string, data?: unknown) {
     this.log({ message, level: 'info', context, data, timestamp: new Date().toISOString() });
   }
 
-  public warn(message: string, context?: string, data?: any) {
+  public warn(message: string, context?: string, data?: unknown) {
     this.log({ message, level: 'warn', context, data, timestamp: new Date().toISOString() });
   }
 
-  public error(message: string, context?: string, data?: any) {
+  public error(message: string, context?: string, data?: unknown) {
     this.log({ message, level: 'error', context, data, timestamp: new Date().toISOString() });
   }
 
-  public debug(message: string, context?: string, data?: any) {
+  public debug(message: string, context?: string, data?: unknown) {
     this.log({ message, level: 'debug', context, data, timestamp: new Date().toISOString() });
   }
 }

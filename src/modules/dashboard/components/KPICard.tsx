@@ -1,4 +1,5 @@
-import { LucideIcon, TrendingUp, TrendingDown } from "lucide-react";
+import { TrendingUp, TrendingDown } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 import { cn } from "@/utils/utils";
 
 interface KPICardProps {
@@ -11,13 +12,6 @@ interface KPICardProps {
   };
   color: "blue" | "emerald" | "amber" | "purple";
 }
-
-const colorMap = {
-  blue: "bg-blue-50 text-blue-600 border-blue-100",
-  emerald: "bg-emerald-50 text-emerald-600 border-emerald-100",
-  amber: "bg-amber-50 text-amber-600 border-amber-100",
-  purple: "bg-purple-50 text-purple-600 border-purple-100",
-};
 
 const iconBgMap = {
   blue: "bg-blue-600 shadow-blue-200",

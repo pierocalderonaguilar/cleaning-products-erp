@@ -2,11 +2,8 @@ import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 
 import {
-  Truck,
   MapPin,
   Clock,
-  Calendar,
-  Search,
   Filter,
   RefreshCw,
   AlertTriangle,

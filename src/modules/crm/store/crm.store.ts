@@ -82,7 +82,7 @@ function computeStats(
   };
 }
 
-export const useCRMStore = create<CRMState>((set, get) => ({
+export const useCRMStore = create<CRMState>((set) => ({
   opportunities: [],
   activities: [],
   evaluations: [],

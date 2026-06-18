@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
-import { ChevronLeft, Edit, Mail, Phone, MapPin, CreditCard, Calendar, ShieldCheck } from "lucide-react";
+import { ChevronLeft, Edit, Mail, MapPin, CreditCard, Calendar, ShieldCheck } from "lucide-react";
 import { useClientsStore } from "../store/clients.store";
 import { PATHS } from "@/constants/paths";
 import { LoadingScreen } from "@/shared/components/feedback/LoadingScreen";

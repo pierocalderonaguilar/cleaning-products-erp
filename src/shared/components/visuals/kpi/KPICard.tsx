@@ -1,4 +1,4 @@
-import { ElementType } from "react";
+import type { ElementType } from "react";
 import { KPITrend } from "./KPITrend";
 import { cn } from "@/utils/utils";
 

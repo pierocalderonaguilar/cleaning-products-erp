@@ -1,4 +1,4 @@
-import { DollarSign, Clock, CheckCircle, TrendingUp, Users } from "lucide-react";
+import { DollarSign, Clock, CheckCircle, TrendingUp } from "lucide-react";
 import { useOrdersStore } from "../../store/orders.store";
 import { KPICard } from "@/shared/components/visuals/kpi/KPICard";
 import { formatCurrency } from "@/utils/currency";

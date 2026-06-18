@@ -12,13 +12,6 @@ export function ClientStats() {
     { title: "Clientes Top", value: stats.top, icon: Star, color: "purple" },
   ];
 
-  const colorMap = {
-    blue: "bg-blue-50 text-blue-600 border-blue-100 shadow-blue-100/50",
-    emerald: "bg-emerald-50 text-emerald-600 border-emerald-100 shadow-emerald-100/50",
-    amber: "bg-amber-50 text-amber-600 border-amber-100 shadow-amber-100/50",
-    purple: "bg-purple-50 text-purple-600 border-purple-100 shadow-purple-100/50",
-  };
-
   const iconBgMap = {
     blue: "bg-blue-600",
     emerald: "bg-emerald-600",

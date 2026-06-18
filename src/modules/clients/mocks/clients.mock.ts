@@ -1,6 +1,7 @@
 import { ClientStatus } from "@/types/enums.types";
+import type { Client } from "../types/client.types";
 
-export const MOCK_CLIENTS = [
+export const MOCK_CLIENTS: Client[] = [
   {
     id: '1',
     companyId: 'comp-01',

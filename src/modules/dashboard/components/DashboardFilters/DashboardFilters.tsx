@@ -1,4 +1,5 @@
-import { Calendar, MapPin, User, Truck, ChevronDown } from "lucide-react";
+import { MapPin, User, Truck, ChevronDown } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 import { useExecutiveDashboardStore } from "../../store/dashboard.store";
 import type { DashboardPeriod } from "../../store/dashboard.store";
 import { cn } from "@/utils/utils";
@@ -10,7 +11,7 @@ export function DashboardFilters() {
     { label: 'Día', value: 'dia' },
     { label: 'Semana', value: 'semana' },
     { label: 'Mes', value: 'mes' },
-    { label: 'Año', value: 'año' },
+    { label: 'Año', value: 'anio' },
   ];
 
   const zones   = ['Todas las Zonas', 'C1', 'C2', 'C3', 'C4', 'C5', 'C6'];
@@ -64,9 +65,9 @@ export function DashboardFilters() {
   );
 }
 
-function FilterDropdown({ icon: Icon, label, options, onChange }: { 
-  icon: any; 
-  label: string; 
+function FilterDropdown({ icon: Icon, label, options, onChange }: {
+  icon: LucideIcon;
+  label: string;
   options: string[];
   onChange: (val: string) => void;
 }) {

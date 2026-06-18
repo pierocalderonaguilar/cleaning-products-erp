@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { Plus, Users, Star, Truck, MapPin, Search, Filter, RefreshCw, CheckCircle } from "lucide-react";
+import { Plus, Users, Star, Truck, MapPin, Filter, RefreshCw, CheckCircle } from "lucide-react";
 import { useDriversStore } from "../store/drivers.store";
 import { DataTable } from "@/shared/components/data/DataTable";
 import type { TableColumn } from "@/types/common.types";

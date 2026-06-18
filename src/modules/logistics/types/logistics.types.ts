@@ -1,4 +1,4 @@
-export type DeliveryStatus = 'PENDING' | 'PREPARING' | 'IN_ROUTE' | 'DELIVERED' | 'DELAYED' | 'CANCELLED';
+export type DeliveryStatus = 'PENDING' | 'PREPARING' | 'EN_RUTA' | 'ENTREGADO' | 'RETRASADO' | 'CANCELADO';
 
 export type Delivery = {
   // BaseEntity fields

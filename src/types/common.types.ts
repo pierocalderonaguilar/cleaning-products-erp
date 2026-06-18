@@ -12,10 +12,12 @@ export type SelectOption = {
   label: string;
 };
 
+import type { ReactNode } from "react";
+
 export type TableColumn<T> = {
   key: keyof T | string;
   header: string;
-  render?: (row: T) => any;
+  render?: (row: T) => ReactNode;
   sortable?: boolean;
 };
 

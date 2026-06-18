@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Warehouse, Package, ArrowRightLeft, AlertTriangle, Search, Filter, RefreshCw, BarChart2 } from "lucide-react";
+import { Warehouse, Package, ArrowRightLeft, AlertTriangle, Filter, RefreshCw, BarChart2 } from "lucide-react";
 import { useProductsStore } from "@/modules/products/store/products.store";
 import { DataTable } from "@/shared/components/data/DataTable";
 import type { TableColumn } from "@/types/common.types";

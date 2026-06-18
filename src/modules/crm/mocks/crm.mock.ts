@@ -1,6 +1,16 @@
+import type {
+  Opportunity,
+  Activity,
+  ClientEvaluation,
+  Tariff,
+  Segment,
+  HistoryEvent,
+  ClientKPIs,
+} from "../types/crm.types";
+
 // ─── Pipeline Opportunities ───────────────────────────────────────────────────
 
-export const MOCK_OPPORTUNITIES = [
+export const MOCK_OPPORTUNITIES: Opportunity[] = [
   {
     id: 'opp-01',
     clientId: '1',
@@ -142,7 +152,7 @@ export const MOCK_OPPORTUNITIES = [
 
 // ─── Activities ───────────────────────────────────────────────────────────────
 
-export const MOCK_ACTIVITIES = [
+export const MOCK_ACTIVITIES: Activity[] = [
   {
     id: 'act-01',
     type: 'llamada',
@@ -254,7 +264,7 @@ export const MOCK_ACTIVITIES = [
 
 // ─── Evaluations ──────────────────────────────────────────────────────────────
 
-export const MOCK_EVALUATIONS = [
+export const MOCK_EVALUATIONS: ClientEvaluation[] = [
   {
     id: 'eval-01',
     clientId: '6',
@@ -325,7 +335,7 @@ export const MOCK_EVALUATIONS = [
 
 // ─── Tariffs ──────────────────────────────────────────────────────────────────
 
-export const MOCK_TARIFFS = [
+export const MOCK_TARIFFS: Tariff[] = [
   {
     id: 'tar-01',
     name: 'Tarifa Base',
@@ -425,7 +435,7 @@ export const MOCK_TARIFFS = [
 
 // ─── Segments ─────────────────────────────────────────────────────────────────
 
-export const MOCK_SEGMENTS = [
+export const MOCK_SEGMENTS: Segment[] = [
   {
     id: 'seg-01',
     name: 'Sin compras > 60 días',
@@ -477,7 +487,7 @@ export const MOCK_SEGMENTS = [
 
 // ─── 360° History Events ──────────────────────────────────────────────────────
 
-export const MOCK_HISTORY_EVENTS = [
+export const MOCK_HISTORY_EVENTS: HistoryEvent[] = [
   { id: 'h01', clientId: '4', type: 'evaluacion', title: 'Evaluación aprobada', description: 'Crédito $75,000 aprobado por Diego Torres.', date: '2025-11-22T10:00:00Z', by: 'Diego Torres' },
   { id: 'h02', clientId: '4', type: 'documento', title: 'Contrato firmado', description: 'Contrato de provisión regular firmado digitalmente.', date: '2025-12-01T09:00:00Z', by: 'Juan Perez' },
   { id: 'h03', clientId: '4', type: 'pedido', title: 'Pedido #P-0045', description: 'Amenities × 200 + Desinfectante × 50.', value: 18500, date: '2026-01-15T11:00:00Z', by: 'Sistema' },
@@ -499,7 +509,7 @@ export const MOCK_HISTORY_EVENTS = [
 
 // ─── Client KPIs ──────────────────────────────────────────────────────────────
 
-export const MOCK_CLIENT_KPIS = [
+export const MOCK_CLIENT_KPIS: ClientKPIs[] = [
   {
     clientId: '1',
     clientName: 'Limpieza Total S.A.',
